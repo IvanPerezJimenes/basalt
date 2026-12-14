@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Basalt
+GenericName=SQL Editor
+GenericName[es]=Editor SQL
+Comment=Cliente de bases de datos SQL para terminal
+Comment[en]=Terminal SQL database client
+Exec=basalt %F
+Icon=basalt
+Terminal=true
+Categories=Development;Database;Utility;
+MimeType=text/x-sql;application/sql;
+Keywords=sql;database;postgres;postgresql;mysql;mariadb;sqlite;query;
+StartupNotify=false

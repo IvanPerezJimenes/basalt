@@ -1,0 +1,42 @@
+[package]
+name = "basalt"
+version = "0.1.0"
+edition = "2021"
+description = "Basalt — a fast TUI database client for the terminal"
+license = "MIT"
+readme = "README.md"
+
+[[bin]]
+name = "basalt"
+path = "src/main.rs"
+
+[dependencies]
+ratatui = "0.29"
+crossterm = "0.28"
+sqlx = { version = "0.8", default-features = false, features = [
+    "runtime-tokio",
+    "tls-rustls",
+    "sqlite",
+    "postgres",
+    "mysql",
+    "chrono",
+    "rust_decimal",
+    "json",
+    "uuid",
+] }
+tokio = { version = "1", features = ["full"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"
+anyhow = "1"
+chrono = { version = "0.4", features = ["serde"] }
+rust_decimal = "1"
+uuid = "1"
+url = "2"
+unicode-width = "0.2"
+futures-util = "0.3"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true

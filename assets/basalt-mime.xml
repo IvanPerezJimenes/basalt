@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="text/x-sql">
+    <comment>SQL script</comment>
+    <comment xml:lang="es">Script SQL</comment>
+    <sub-class-of type="text/plain"/>
+    <glob pattern="*.sql"/>
+    <glob pattern="*.psql"/>
+    <magic priority="40">
+      <match value="SELECT " type="string" offset="0:2048"/>
+    </magic>
+  </mime-type>
+</mime-info>

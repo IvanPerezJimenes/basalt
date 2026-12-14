@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#241C15"/>
+      <stop offset="1" stop-color="#120F0C"/>
+    </linearGradient>
+    <linearGradient id="main" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F4C288"/>
+      <stop offset="0.55" stop-color="#E2A060"/>
+      <stop offset="1" stop-color="#C07E3E"/>
+    </linearGradient>
+    <linearGradient id="left" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D18C4A"/>
+      <stop offset="1" stop-color="#9A5F2B"/>
+    </linearGradient>
+    <linearGradient id="right" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#DDA06A"/>
+      <stop offset="1" stop-color="#A9682F"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE2BC" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FFE2BC" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#bg)"/>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="none" stroke="#3A2E22" stroke-width="6"/>
+
+  <!-- light from the top-left -->
+  <path d="M128 44 Q64 64 44 128 L44 128 Q44 60 112 44 Z" fill="url(#rim)" opacity="0.35"/>
+
+  <!-- left column -->
+  <g>
+    <polygon points="146,196 196,166 246,196 246,392 196,422 146,392" fill="url(#left)"/>
+    <polygon points="146,196 196,166 246,196 196,226" fill="#F0BE86"/>
+    <path d="M196 226 L196 422" stroke="#8A5226" stroke-width="4" opacity="0.55"/>
+    <path d="M158 250 L234 250 M158 300 L234 300 M158 350 L234 350" stroke="#7C491F" stroke-width="5" opacity="0.45"/>
+  </g>
+
+  <!-- right column -->
+  <g>
+    <polygon points="266,176 316,146 366,176 366,392 316,422 266,392" fill="url(#right)"/>
+    <polygon points="266,176 316,146 366,176 316,206" fill="#F2C48E"/>
+    <path d="M316 206 L316 422" stroke="#8A5226" stroke-width="4" opacity="0.5"/>
+    <path d="M278 230 L354 230 M278 285 L354 285 M278 340 L354 340" stroke="#7C491F" stroke-width="5" opacity="0.4"/>
+  </g>
+
+  <!-- central, tallest column -->
+  <g>
+    <polygon points="206,136 256,104 306,136 306,400 256,432 206,400" fill="url(#main)"/>
+    <polygon points="206,136 256,104 306,136 256,168" fill="#FFDFB4"/>
+    <path d="M256 168 L256 432" stroke="#A9682F" stroke-width="4" opacity="0.35"/>
+    <path d="M218 200 L294 200 M218 258 L294 258 M218 316 L294 316 M218 374 L294 374" stroke="#A9682F" stroke-width="5" opacity="0.28"/>
+  </g>
+
+  <!-- terminal cursor accent -->
+  <rect x="236" y="282" width="40" height="9" rx="4.5" fill="#2A1E13" opacity="0.55"/>
+</svg>
